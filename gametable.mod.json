@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "id": "local.example.starter-pack",
+  "name": "Starter Table Pack",
+  "version": "1.0.0",
+  "type": "game-pack",
+  "entry": {
+    "setup": "setup.json",
+    "script": "scripts/main.js"
+  },
+  "assets": ["setup.json"],
+  "compatibility": {
+    "engine": ">=0.1 <1.0"
+  },
+  "capabilities": {
+    "version": "1",
+    "allowed": ["log", "spawn-object", "register-action", "read-world", "object-action", "saved-data", "subscribe-events"]
+  },
+  "license": "MIT",
+  "tags": ["cards", "starter", "sandbox"]
+}
